@@ -1,0 +1,44 @@
+1. What is a Hash Table?
+Data Structure: A hash table is a collection of data that uses keys to store and retrieve values, similar to an array but without needing to know the specific index [00:25].
+
+Core Components: It is made up of internal containers called buckets [00:34].
+
+Efficiency: Ideally, looking up a value is extremely fast because you only need to hash the key to find the exact bucket where the data is stored [01:39].
+
+2. How It Works (The Hashing Process)
+Hash Function: A function that takes arbitrary data (like a string) and converts it into a number [00:44].
+
+Mapping: This number determines which bucket the value will be stored in [00:55].
+
+Distribution: To keep the table efficient, a good hash function uses prime numbers to ensure values are distributed evenly across all buckets [07:31].
+
+3. Handling Collisions
+Definition: A collision occurs when two different keys produce the same hash and map to the same bucket [01:22].
+
+Impact: Collisions make the table less efficient because you have to perform a linear search within the bucket to find the correct value [02:11].
+
+Solution (Buckets as Linked Lists): Internally, buckets often function as linked lists. If multiple items share a bucket, the program iterates through the list until it finds a matching key [07:37].
+
+4. Dynamic Resizing
+Why Resize: As more data is added, collisions become more likely. To maintain speed, the table must grow [02:16].
+
+The Process: When a table reaches a certain capacity, a new, larger table is created (usually double the size) [07:06].
+
+Cost: Resizing is an "expensive" operation because every existing item must be re-hashed and moved into the new buckets [04:13].
+
+5. Python Implementation Basics
+Primary Methods:
+
+put(key, value): Hashes the key and stores the value in the corresponding bucket [06:02].
+
+get(key): Hashes the key to locate the bucket and retrieves the value [06:02].
+
+Classes Used:
+
+Entry Class: Wraps the individual key-value pairs [08:13].
+
+Bucket Class: Manages the storage (linked list) for each index [05:35].
+
+Map/Hash Table Class: Orchestrates the array of buckets and the hashing logic [05:46].
+
+Reference Video: Hash Tables explained with PYTHON

@@ -1,0 +1,22 @@
+hashmaps are also known as Dictionaries
+
+They store information called values 
+
+and pairs up with identifiers called keys
+
+fro examle a gpa data base 
+
+there is a key which is the unique student id and the GPA along with it which is the value
+
+How they work:
+they are built of ppredefined data structures like an array like hasharrays do also have keys that can store value but for arrays the keys are preset which use index 
+
+a hash map is created from an array using hash function
+
+the most common issue in hash is collision it occurs when a hash function tries to assign a value to a key that has already been used
+
+in a hash function once they map data to a key they cant change the key
+
+the key in a hash map must always be immutable
+
+there are 3 ways retreiving data hachmap .keys, .values, .item
